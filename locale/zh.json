@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "页内查找",
+    "description": "按 Ctrl+F 在当前页面里查找文字，并在命中项之间跳转。桌面版没有浏览器查找栏，这个插件补上它。",
+    "detail": "docs/DETAIL.md"
+  }
+}

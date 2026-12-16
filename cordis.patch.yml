@@ -1,0 +1,3 @@
+- insert:
+    - id: find-bar
+      name: '@mingxiaren/dsh-find-bar'

@@ -1,0 +1,39 @@
+{
+  "name": "@mingxiaren/dsh-find-bar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ctrl+F find bar for the DSH web page: search the visible text and jump between matches.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mingxiaren/dsh-find-bar.git"
+  },
+  "homepage": "https://github.com/mingxiaren/dsh-find-bar#readme",
+  "bugs": {
+    "url": "https://github.com/mingxiaren/dsh-find-bar/issues"
+  },
+  "keywords": ["dsh", "deepseek-harness", "find-in-page", "ctrl-f"],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "README.md",
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-layout"]
+    }
+  }
+}

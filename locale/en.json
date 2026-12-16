@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Find in page",
+    "description": "Press Ctrl+F to search the text of the current page and step through the matches. Works inside the desktop app, which has no browser find bar.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
